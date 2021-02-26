@@ -1,5 +1,3 @@
-# SonarQube
-
 This document aims to guide the reader to do some basic setup and run static code analysis on its projects. SonarQube is an open-source platform for continuous inspection of code quality, perform automatic reviews, detect bugs, code smells, and security vulnerabilities.
 
 Rootstrap counts with its instance of SonarQube, this tool can be used both for code audit and SDLC, to get specific results and improve the quality of the software we develop. To perform the analysis scan we can follow two approaches, run the scan from our local machine or integrate the scan to GitHub through Github Action flows.
